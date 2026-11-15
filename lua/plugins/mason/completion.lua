@@ -30,44 +30,50 @@ return {
 			},
 
 			completion = {
-				documentation = {
-					auto_show = true,
-					auto_show_delay_ms = 200,
-				},
-			},
+        menu = {
+          border = "none",
+        },
+        documentation = {
+          auto_show = true,
+          auto_show_delay_ms = 200,
+          window = {
+            border = "none"
+          }
+        },
+      },
 
-			cmdline = {
-				completion = {
-					menu = {
-						auto_show = true,
-					},
-				},
-				keymap = {
-					preset = "inherit",
-					["<CR>"] = { "fallback" },
-					["<Tab>"] = { "accept", "fallback" },
-					["<C-n>"] = { "select_next", "fallback" },
-					["<C-p>"] = { "select_prev", "fallback" },
-				},
-				default = { "cmdline", "path" },
-			},
+      cmdline = {
+        completion = {
+          menu = {
+            auto_show = true,
+          },
+        },
+        keymap = {
+          preset = "inherit",
+          ["<CR>"] = { "fallback" },
+          ["<Tab>"] = { "accept", "fallback" },
+          ["<C-n>"] = { "select_next", "fallback" },
+          ["<C-p>"] = { "select_prev", "fallback" },
+        },
+        default = { "cmdline", "path" },
+      },
 
-			sources = {
-				providers = {
-					lsp = { name = "lsp", module = "blink.cmp.sources.lsp" },
-					buffer = { name = "buffer", module = "blink.cmp.sources.buffer" },
-					path = {
-						name = "path",
-						module = "blink.cmp.sources.path",
-						opts = {
-							show_hidden_files_by_default = true,
-						},
-					},
-					snippets = { name = "snippets", module = "blink.cmp.sources.snippets" },
-				},
-				default = { "lsp", "snippets", "path", "buffer" },
-			},
-		})
-	end,
+      sources = {
+        providers = {
+          lsp = { name = "lsp", module = "blink.cmp.sources.lsp" },
+          buffer = { name = "buffer", module = "blink.cmp.sources.buffer" },
+          path = {
+            name = "path",
+            module = "blink.cmp.sources.path",
+            opts = {
+              show_hidden_files_by_default = true,
+            },
+          },
+          snippets = { name = "snippets", module = "blink.cmp.sources.snippets" },
+        },
+        default = { "lsp", "snippets", "path", "buffer" },
+      },
+    })
+  end,
 }
 

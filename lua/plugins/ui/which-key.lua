@@ -10,7 +10,7 @@ return {
 		MiniIcons.mock_nvim_web_devicons()
 
 		require("which-key").setup({
-			preset = "helix",
+			preset = "classic",
 		})
 	end,
 	keys = {
@@ -23,3 +23,4 @@ return {
 		},
 	},
 }
+

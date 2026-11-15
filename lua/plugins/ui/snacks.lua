@@ -9,7 +9,7 @@ return {
 		picker = {
 			enabled = true,
 			layout = {
-				preset = "vscode",
+				preset = "ivy",
 			},
 			sources = {
 				explorer = {

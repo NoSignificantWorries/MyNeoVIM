@@ -25,7 +25,7 @@ return {
 			view_search = "virtualtext",
 		},
 		popupmenu = {
-			enabled = true,
+			enabled = false,
 			backend = "nui",
 			kind_icons = {},
 		},
@@ -38,14 +38,14 @@ return {
 		},
 		views = {
 			mini = {
-				position = { row = "95%", col = "100%" },
-				size = { width = "auto", height = "auto" },
+			-- 	position = { row = "95%", col = "100%" },
+			-- 	size = { width = "auto", height = "auto" },
 				border = { style = "none" },
 			},
 			cmdline = {
-				position = { row = "20%", col = "50%" },
-				size = { width = "30%", height = 1 },
-				border = { style = "rounded" },
+			-- 	position = { row = "100%", col = "0%" },
+			-- 	size = { width = "auto", height = "auto" },
+				border = { style = "none" },
 			},
 		},
 		routes = {
@@ -72,7 +72,7 @@ return {
 	},
 	dependencies = {
 		"MunifTanjim/nui.nvim",
-		-- "rcarriga/nvim-notify",
+		"rcarriga/nvim-notify",
 	},
 
 	config = function(_, opts)

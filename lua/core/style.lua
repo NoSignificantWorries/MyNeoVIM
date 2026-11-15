@@ -72,9 +72,10 @@ vim.diagnostic.config({
 	update_in_insert = false,
 })
 
-vim.o.winborder = "rounded"
+vim.o.winborder = "none"
 
 vim.opt.fillchars = { eob = " " }
 
 vim.ui.select = require("dropbar.utils.menu").select
+
 
