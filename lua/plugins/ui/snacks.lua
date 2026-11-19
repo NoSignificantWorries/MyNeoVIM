@@ -16,7 +16,7 @@ return {
 					hidden = true,
 					ignored = true,
 					auto_close = false,
-					layout = { preset = "sidebar", layout = { position = "right" }, preview = false },
+					layout = { preset = "sidebar", layout = { position = "left" }, preview = false },
 				},
 			},
 		},
@@ -58,7 +58,7 @@ return {
 			},
 		},
 		explorer = {
-			enabled = false,
+			enabled = true,
 		},
 		image = { enabled = true },
 		indent = { enabled = false },
@@ -72,7 +72,7 @@ return {
 			left = { "mark", "sign" }, -- priority of signs on the left (high to low)
 			right = { "fold", "git" }, -- priority of signs on the right (high to low)
 			folds = {
-				open = false, -- show open fold icons
+				open = true, -- show open fold icons
 				git_hl = true, -- use Git Signs hl for fold icons
 			},
 		},
@@ -240,20 +240,20 @@ return {
 			end,
 			desc = "Goto T[y]pe Definition",
 		},
-		{
-			"<leader>ss",
-			function()
-				Snacks.picker.lsp_symbols()
-			end,
-			desc = "LSP Symbols",
-		},
-		{
-			"<leader>sS",
-			function()
-				Snacks.picker.lsp_workspace_symbols()
-			end,
-			desc = "LSP Workspace Symbols",
-		},
-	},
+    {
+      "<leader>ss",
+      function()
+        Snacks.picker.lsp_symbols()
+      end,
+      desc = "LSP Symbols",
+    },
+    {
+      "<leader>sS",
+      function()
+        Snacks.picker.lsp_workspace_symbols()
+      end,
+      desc = "LSP Workspace Symbols",
+    },
+  },
 }
 
