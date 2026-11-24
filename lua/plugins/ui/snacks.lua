@@ -64,7 +64,7 @@ return {
 		indent = { enabled = false },
 		quickfile = { enabled = true },
 		input = { enabled = true },
-		notifier = { enabled = true },
+		notifier = { enabled = false },
 		scope = { enabled = false },
 		scroll = { enabled = false },
 		statuscolumn = {
