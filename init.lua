@@ -10,6 +10,7 @@ else
 	require("core.keymaps")
 	require("core.lazy")
 	-- require("plugins.lang.lua")
+  require("config.terminal")
 	require("core.style")
 
 	require("core.autocmds")

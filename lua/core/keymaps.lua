@@ -1,7 +1,7 @@
 local map = vim.keymap.set
 
 -- Terminal working
-map("t", "<A-q>", "<C-\\><C-n>", { desc = "Quit terminal mode" })
+map("t", "<Esc>", "<C-\\><C-n>", { desc = "Quit terminal mode" })
 map("t", "<C-k>", "<C-\\><C-n><C-w>k")
 map("t", "<C-j>", "<C-\\><C-n><C-w>j")
 map("t", "<C-h>", "<C-\\><C-n><C-w>h")
