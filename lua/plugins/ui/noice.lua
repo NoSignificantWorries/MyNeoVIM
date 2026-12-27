@@ -38,13 +38,13 @@ return {
 		},
 		views = {
 			mini = {
-			-- 	position = { row = "95%", col = "100%" },
-			-- 	size = { width = "auto", height = "auto" },
+				-- 	position = { row = "95%", col = "100%" },
+				-- 	size = { width = "auto", height = "auto" },
 				border = { style = "none" },
 			},
 			cmdline = {
-			-- 	position = { row = "100%", col = "0%" },
-			-- 	size = { width = "auto", height = "auto" },
+				-- 	position = { row = "100%", col = "0%" },
+				-- 	size = { width = "auto", height = "auto" },
 				border = { style = "none" },
 			},
 		},
@@ -76,11 +76,10 @@ return {
 	},
 
 	config = function(_, opts)
-		-- require("notify").setup({
-		-- 	background_colour = "#1e222a",
-		-- })
+		require("notify").setup({
+			background_colour = "#1e222a",
+		})
 
 		require("noice").setup(opts)
 	end,
 }
-

@@ -79,3 +79,8 @@ vim.o.winborder = "none"
 vim.opt.fillchars = { eob = " " }
 
 vim.ui.select = require("dropbar.utils.menu").select
+
+vim.diagnostic.config({
+	virtual_text = false,
+	virtual_lines = { current_line = true },
+})
