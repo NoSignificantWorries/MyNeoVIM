@@ -78,6 +78,7 @@ return {
 	config = function(_, opts)
 		require("notify").setup({
 			background_colour = "#1e222a",
+			border = "single",
 		})
 
 		require("noice").setup(opts)

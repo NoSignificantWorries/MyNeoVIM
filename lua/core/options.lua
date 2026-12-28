@@ -19,7 +19,6 @@ o.showbreak = "↳ "
 
 o.number = true
 o.relativenumber = true
--- o.scrolloff = 20
 o.so = 8
 vim.cmd("set formatoptions-=cro")
 
@@ -41,7 +40,7 @@ end
 
 o.foldmethod = "expr"
 o.foldexpr = "v:lua.vim.treesitter.foldexpr()"
-o.foldcolumn = "1"
+o.foldcolumn = "0"
 o.foldlevel = 99
 o.foldlevelstart = 99
 o.foldenable = true

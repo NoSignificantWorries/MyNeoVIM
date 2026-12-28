@@ -10,7 +10,7 @@ return {
 				python = { "ruff" },
 				json = { "prettier" },
 				jsonc = { "prettier" },
-				-- rust = { "rustfmt" },
+				rust = { "rustfmt" },
 				go = { "goimports" },
 				-- kdl = { "kdlfmt" },
 				-- nix = { "nixfmt" },
@@ -34,4 +34,3 @@ return {
 		})
 	end,
 }
-

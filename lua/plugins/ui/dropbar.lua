@@ -7,6 +7,14 @@ return {
 		build = "make",
 	},
 	config = function()
+		require("dropbar").setup({
+			menu = {
+				win_configs = {
+					border = "single",
+				},
+			},
+		})
+
 		local MiniIcons = require("mini.icons")
 		MiniIcons.setup()
 		MiniIcons.mock_nvim_web_devicons()
@@ -17,4 +25,3 @@ return {
 		vim.keymap.set("n", "];", dropbar_api.select_next_context, { desc = "Select next context" })
 	end,
 }
-

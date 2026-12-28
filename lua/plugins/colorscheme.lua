@@ -10,6 +10,7 @@ return {
 			float = {
 				transparent = true,
 				solid = true,
+				border = "single",
 			},
 			show_end_of_buffer = false,
 			term_colors = true,

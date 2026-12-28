@@ -21,7 +21,7 @@ return {
 				["<C-f>"] = { "scroll_documentation_up", "fallback" },
 				["<C-l>"] = { "snippet_forward", "fallback" },
 				["<C-h>"] = { "snippet_backward", "fallback" },
-				-- ["<C-e>"] = { "hide" },
+				["<C-e>"] = { "hide" },
 			},
 
 			appearance = {
@@ -30,50 +30,54 @@ return {
 			},
 
 			completion = {
-        menu = {
-          border = "none",
-        },
-        documentation = {
-          auto_show = true,
-          auto_show_delay_ms = 200,
-          window = {
-            border = "none"
-          }
-        },
-      },
+				menu = {
+					border = "single",
+				},
+				documentation = {
+					auto_show = true,
+					auto_show_delay_ms = 200,
+					window = {
+						border = "single",
+					},
+				},
+			},
 
-      cmdline = {
-        completion = {
-          menu = {
-            auto_show = true,
-          },
-        },
-        keymap = {
-          preset = "inherit",
-          ["<CR>"] = { "fallback" },
-          ["<Tab>"] = { "accept", "fallback" },
-          ["<C-n>"] = { "select_next", "fallback" },
-          ["<C-p>"] = { "select_prev", "fallback" },
-        },
-        default = { "cmdline", "path" },
-      },
+			cmdline = {
+				completion = {
+					menu = {
+						auto_show = true,
+					},
+				},
+				keymap = {
+					preset = "inherit",
+					["<CR>"] = { "fallback" },
+					["<Tab>"] = { "accept", "fallback" },
+					["<C-n>"] = { "select_next", "fallback" },
+					["<C-p>"] = { "select_prev", "fallback" },
+				},
+				default = { "cmdline", "path" },
+			},
 
-      sources = {
-        providers = {
-          lsp = { name = "lsp", module = "blink.cmp.sources.lsp" },
-          buffer = { name = "buffer", module = "blink.cmp.sources.buffer" },
-          path = {
-            name = "path",
-            module = "blink.cmp.sources.path",
-            opts = {
-              show_hidden_files_by_default = true,
-            },
-          },
-          snippets = { name = "snippets", module = "blink.cmp.sources.snippets" },
-        },
-        default = { "lsp", "snippets", "path", "buffer" },
-      },
-    })
-  end,
+			sources = {
+				providers = {
+					lsp = { name = "lsp", module = "blink.cmp.sources.lsp" },
+					buffer = { name = "buffer", module = "blink.cmp.sources.buffer" },
+					path = {
+						name = "path",
+						module = "blink.cmp.sources.path",
+						opts = {
+							show_hidden_files_by_default = true,
+						},
+					},
+					snippets = { name = "snippets", module = "blink.cmp.sources.snippets" },
+				},
+				default = { "lsp", "snippets", "path", "buffer" },
+			},
+		})
+
+		vim.api.nvim_set_hl(0, "BlinkCmpMenuSelection", {
+			bg = "NONE",
+			underline = true,
+		})
+	end,
 }
-
